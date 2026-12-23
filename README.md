@@ -10,7 +10,7 @@ This kit runs three published releases against a fake Jira that records the cred
 | 0.23.1 | The first fix |
 | 0.24.10 | The newest release tested |
 
-If you run mcp-atlassian, use 0.24.1 or later. The first fix left part of the older route unguarded, and a second advisory closed it. This kit doesn't test that gap.
+If you run mcp-atlassian, use 0.24.10 or later, because several other security fixes landed after 0.24.1. The first fix left part of the older route unguarded, and a second advisory closed it in 0.24.1. This kit doesn't test that gap.
 
 Everything binds to 127.0.0.1. All credentials are fake.
 
