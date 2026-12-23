@@ -1,0 +1,60 @@
+{
+ "release": "0.24.10",
+ "caller_credentials": "Token FAKE-USER-TOKEN",
+ "results": {
+  "streamable-http | fallback=false": {
+   "HEAD /mcp": 405,
+   "initialize": 200,
+   "tools/call": 200,
+   "reply": "event: message\r\ndata: {\"jsonrpc\":\"2.0\",\"id\":2,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"Error calling tool 'search': Invalid user Jira token or configuration: Unable to get current user account ID: Could not find accountId, key, or name in user data: {'issues': [], 'total': 0, 'startAt': 0, 'maxResults': 1}\"}],\"isError\":true}}\r\n\r\n",
+   "fake_jira_received": [
+    {
+     "path": "/rest/api/2/myself",
+     "auth": "Bearer FAKE-USER-TOKEN"
+    }
+   ]
+  },
+  "streamable-http | fallback=true": {
+   "HEAD /mcp": 405,
+   "initialize": 200,
+   "tools/call": 200,
+   "reply": "event: message\r\ndata: {\"jsonrpc\":\"2.0\",\"id\":2,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"Error calling tool 'search': Invalid user Jira token or configuration: Unable to get current user account ID: Could not find accountId, key, or name in user data: {'issues': [], 'total': 0, 'startAt': 0, 'maxResults': 1}\"}],\"isError\":true}}\r\n\r\n",
+   "fake_jira_received": [
+    {
+     "path": "/rest/api/2/myself",
+     "auth": "Bearer FAKE-USER-TOKEN"
+    }
+   ]
+  },
+  "sse | fallback=false": {
+   "HEAD /sse": 200,
+   "GET /sse": 200,
+   "POST initialize": 202,
+   "init_reply": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"protocolVersion\":\"2025-03-26\",\"capabilities\":",
+   "POST initialized": 202,
+   "POST tools/call": 202,
+   "reply": "{\"jsonrpc\":\"2.0\",\"id\":2,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"Error calling tool 'search': Invalid user Jira token or configuration: Unable to get current user account ID: Could not find accountId, key, or name in user data: {'issues': [], 'total': 0, 'startAt': 0, 'maxResults': 1}\"}],\"isError\":true}}",
+   "fake_jira_received": [
+    {
+     "path": "/rest/api/2/myself",
+     "auth": "Bearer FAKE-USER-TOKEN"
+    }
+   ]
+  },
+  "sse | fallback=true": {
+   "HEAD /sse": 200,
+   "GET /sse": 200,
+   "POST initialize": 202,
+   "init_reply": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"protocolVersion\":\"2025-03-26\",\"capabilities\":",
+   "POST initialized": 202,
+   "POST tools/call": 202,
+   "reply": "{\"jsonrpc\":\"2.0\",\"id\":2,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"Error calling tool 'search': Invalid user Jira token or configuration: Unable to get current user account ID: Could not find accountId, key, or name in user data: {'issues': [], 'total': 0, 'startAt': 0, 'maxResults': 1}\"}],\"isError\":true}}",
+   "fake_jira_received": [
+    {
+     "path": "/rest/api/2/myself",
+     "auth": "Bearer FAKE-USER-TOKEN"
+    }
+   ]
+  }
+ }
+}
